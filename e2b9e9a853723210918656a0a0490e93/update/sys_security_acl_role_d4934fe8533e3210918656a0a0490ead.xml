@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl_role">
+    <sys_security_acl_role action="INSERT_OR_UPDATE">
+        <sys_class_name>sys_security_acl_role</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-01-29 13:25:13</sys_created_on>
+        <sys_id>d4934fe8533e3210918656a0a0490ead</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_1903131_iplookup_ipaddressinfo.x_1903131_iplookup.user</sys_name>
+        <sys_package display_value="IPLookup" source="x_1903131_iplookup">e2b9e9a853723210918656a0a0490e93</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="IPLookup">e2b9e9a853723210918656a0a0490e93</sys_scope>
+        <sys_security_acl display_value="x_1903131_iplookup_ipaddressinfo">18934fe8533e3210918656a0a0490ea8</sys_security_acl>
+        <sys_update_name>sys_security_acl_role_d4934fe8533e3210918656a0a0490ead</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-01-29 13:25:13</sys_updated_on>
+        <sys_user_role display_value="x_1903131_iplookup.user" name="x_1903131_iplookup.user">beb92da853723210918656a0a0490e48</sys_user_role>
+    </sys_security_acl_role>
+</record_update>

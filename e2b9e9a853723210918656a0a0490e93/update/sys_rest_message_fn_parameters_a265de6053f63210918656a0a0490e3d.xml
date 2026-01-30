@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_rest_message_fn_parameters">
+    <sys_rest_message_fn_parameters action="INSERT_OR_UPDATE">
+        <name>ipaddress</name>
+        <rest_message_function display_value="GetIPInfo">2515966053f63210918656a0a0490e16</rest_message_function>
+        <sys_class_name>sys_rest_message_fn_parameters</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-01-29 10:03:34</sys_created_on>
+        <sys_id>a265de6053f63210918656a0a0490e3d</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name>ipaddress</sys_name>
+        <sys_package display_value="IPLookup" source="x_1903131_iplookup">e2b9e9a853723210918656a0a0490e93</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="IPLookup">e2b9e9a853723210918656a0a0490e93</sys_scope>
+        <sys_update_name>sys_rest_message_fn_parameters_a265de6053f63210918656a0a0490e3d</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-01-29 10:04:08</sys_updated_on>
+        <type>string</type>
+        <value>1.1.1.1</value>
+    </sys_rest_message_fn_parameters>
+</record_update>
